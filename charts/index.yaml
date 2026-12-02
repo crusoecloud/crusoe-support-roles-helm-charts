@@ -2,6 +2,29 @@ apiVersion: v1
 entries:
   crusoe-support-roles:
   - apiVersion: v2
+    appVersion: v0.2.1
+    created: "2026-12-02T01:24:34.344067761Z"
+    description: A Helm chart for managing Crusoe support roles in Crusoe Managed
+      Kubernetes (CMK) clusters.
+    digest: 75aeb0128d8a8002f0770defa941baf4deaf4f8a7d6805a872946657b66fac98
+    home: https://github.com/crusoecloud/crusoe-support-roles-helm-charts
+    keywords:
+    - crusoe
+    - rbac
+    - support
+    - roles
+    kubeVersion: '>=1.17.0-0'
+    maintainers:
+    - name: Crusoe Cloud
+      url: https://github.com/crusoecloud/crusoe-support-roles-helm-charts
+    name: crusoe-support-roles
+    sources:
+    - https://github.com/crusoecloud/crusoe-support-roles-helm-charts
+    type: application
+    urls:
+    - https://github.com/crusoecloud/crusoe-support-roles-helm-charts/releases/download/crusoe-support-roles-0.2.1/crusoe-support-roles-0.2.1.tgz
+    version: 0.2.1
+  - apiVersion: v2
     appVersion: v0.2.0
     created: "2026-06-18T19:49:17.386405205Z"
     description: A Helm chart for managing Crusoe support roles in Crusoe Managed
@@ -70,4 +93,4 @@ entries:
     urls:
     - https://github.com/crusoecloud/crusoe-support-roles-helm-charts/releases/download/crusoe-support-roles-0.1.0/crusoe-support-roles-0.1.0.tgz
     version: 0.1.0
-generated: "2026-06-18T19:49:17.386418509Z"
+generated: "2026-12-02T01:24:34.344097806Z"
