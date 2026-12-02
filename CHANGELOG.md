@@ -1,3 +1,7 @@
+## v0.2.1
+
+* No changes to the chart. This release only bumps the version so existing installs are reinstalled and pick up updates that are not part of this chart
+
 ## v0.2.0
 
 * Promote the chart out of alpha
